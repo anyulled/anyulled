@@ -1,5 +1,7 @@
 ### Hi there 👋
 
+[![@anyulled's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=anyulled&theme=0)](https://git-wrapped.com/2026/anyulled)
+
 I'm Anyul Rivas, a Senior Architect currently working on [GFT](https://www.gft.com/es/es), and postgraduate student at [UPC](https://upcschool.upc.edu/).
 
 Here are some ideas to get you started:
